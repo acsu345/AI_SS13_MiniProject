@@ -1,0 +1,129 @@
+Bạn là Senior System Analyst.
+
+Thiết kế SRS cho hệ thống Hotel Management System.
+
+Yêu cầu:
+- Có ít nhất 3 module
+- Có ít nhất 3 actor
+- Hệ thống thực tế
+- Chỉ trả lời danh sách module, actor và mô tả ngắn.
+
+Dựa trên kết quả trên, hãy tạo:
+
+1. Project Overview
+2. Business Goals
+3. Scope
+4. Out of Scope
+5. Assumptions
+6. Constraints
+
+Viết ngắn gọn theo chuẩn SRS.
+
+Viết Functional Requirements.
+
+Chia theo từng module.
+
+Mỗi chức năng gồm:
+- ID
+- Name
+- Description
+
+Tạo User Stories cho toàn bộ actor.
+
+Format:
+
+As a...
+I want...
+So that...
+
+Mỗi actor tối thiểu 5 user stories.
+
+Sinh Use Case Specification.
+
+Mỗi Use Case gồm:
+
+- Name
+- Actor
+- Preconditions
+- Main Flow
+- Alternative Flow
+- Postconditions
+
+Viết Non Functional Requirements gồm:
+
+- Performance
+- Security
+- Availability
+- ScalabilityThiết kế database.
+
+Chỉ trả về:
+
+Tên bảng
+
+Các cột
+
+Primary Key
+
+Foreign Key
+- Maintainability
+- Reliability
+
+Kiểm tra database.
+
+Nếu thiếu bảng hoặc quan hệ thì bổ sung.
+
+Thêm trường trạng thái, thời gian tạo, cập nhật nếu cần.
+
+Không giải thích.
+
+
+Kiểm tra ERD.
+
+Nếu còn thiếu quan hệ hoặc cardinality thì sửa lại.
+
+Chỉ trả về Mermaid mới.
+
+Sinh Use Case Diagram bằng Mermaid.
+
+Bao gồm toàn bộ actor và chức năng.
+
+Chỉ trả về Mermaid.
+
+Kiểm tra Use Case Diagram.
+
+Nếu actor hoặc chức năng còn thiếu thì bổ sung.
+
+Chỉ trả về Mermaid mới.
+
+Liệt kê REST API cho toàn bộ hệ thống.
+
+Format:
+
+Method
+
+URL
+
+Description
+
+Sinh Business Rules cho hệ thống.
+
+Đánh số BR-01...
+
+Ngắn gọn.
+Tổng hợp toàn bộ nội dung đã sinh thành tài liệu SRS hoàn chỉnh.
+
+Không thêm lời mở đầu hoặc kết thúc.
+
+Format theo các mục:
+
+1. Introduction
+2. Overall Description
+3. Functional Requirements
+4. Non Functional Requirements
+5. User Stories
+6. Use Cases
+7. Business Rules
+8. Database Design
+9. API
+10. Appendix
+
